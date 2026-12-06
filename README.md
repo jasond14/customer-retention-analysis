@@ -1,4 +1,7 @@
 # customer-retention-analysis
+
+[Overview Link](https://docs.google.com/document/d/1DOk50_kFPt_OFWBkX-HtAtHvYhhmXDexAtlN57JE0m8/edit?usp=sharing)
+
 ## Business Objective
 Goal: Increase repeat purchase rates from recurring customers
 
