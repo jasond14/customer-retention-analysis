@@ -81,6 +81,6 @@ Repeat customers
 Repeat purchase rate
 
 ## Findings and Recommendations
-Focus marketing efforts mainly toward the United Kingdom
-Identify opportunities to encourage first-time customers to make repeat purchases
-Identify why repeat customers tend to be higher towards the end of the year
+- Focus marketing efforts mainly toward the United Kingdom
+- Identify opportunities to encourage first-time customers to make repeat purchases
+- Identify why repeat customers tend to be higher towards the end of the year
